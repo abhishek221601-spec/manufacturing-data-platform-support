@@ -1,0 +1,4 @@
+ID,Issue,Owner,Before,After,State,Next step
+INC-01,Missing event,Data engineering,200,0,Resolved,Monitor next shift
+INC-02,Duplicate event,Integration team,120,120,Open,Compare retry keys
+INC-03,Blank result,Station team,48,48,Open,Verify source readings

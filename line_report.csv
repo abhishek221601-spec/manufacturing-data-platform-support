@@ -1,0 +1,7 @@
+line,shift,expected_units,missing,duplicates,blanks,valid,exception_pct
+A,Day,2000,0,20,8,1972,1.4
+A,Night,2000,0,20,8,1972,1.4
+B,Day,2000,0,20,8,1972,1.4
+B,Night,2000,200,20,8,1772,11.4
+C,Day,2000,0,20,8,1972,1.4
+C,Night,2000,0,20,8,1972,1.4

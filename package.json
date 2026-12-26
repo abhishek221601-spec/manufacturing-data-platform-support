@@ -1,0 +1,13 @@
+{
+  "dependencies": {
+    "@electric-sql/pglite": "^0.6.4",
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "kafkajs": "^2.2.4",
+    "zod": "^4.6.7"
+  },
+  "name": "manufacturing-data-platform-support",
+  "private": true,
+  "scripts": {
+    "test": "node verify.mjs && node dashboard-test.mjs && node test.mjs"
+  }
+}

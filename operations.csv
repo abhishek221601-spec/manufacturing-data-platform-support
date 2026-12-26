@@ -1,0 +1,13 @@
+Stage,Line,Shift,Expected,Missing,Duplicates,Blanks,Valid,Exceptions,Rate
+Before,A,Day,2000,0,20,8,1972,28,0.014
+Before,A,Night,2000,0,20,8,1972,28,0.014
+Before,B,Day,2000,0,20,8,1972,28,0.014
+Before,B,Night,2000,200,20,8,1772,228,0.114
+Before,C,Day,2000,0,20,8,1972,28,0.014
+Before,C,Night,2000,0,20,8,1972,28,0.014
+After,A,Day,2000,0,20,8,1972,28,0.014
+After,A,Night,2000,0,20,8,1972,28,0.014
+After,B,Day,2000,0,20,8,1972,28,0.014
+After,B,Night,2000,0,20,8,1972,28,0.014
+After,C,Day,2000,0,20,8,1972,28,0.014
+After,C,Night,2000,0,20,8,1972,28,0.014

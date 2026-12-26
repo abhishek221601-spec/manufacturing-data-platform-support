@@ -1,0 +1,369 @@
+unit,line,shift,received,result,issue
+0,A,Day,2026-10-01 06:00:00,,Blank result
+3,A,Day,2026-10-01 06:03:41,PASS,Duplicate event
+103,B,Day,2026-10-01 08:03:41,PASS,Duplicate event
+203,C,Day,2026-10-01 10:03:41,PASS,Duplicate event
+250,B,Day,2026-10-01 11:00:00,,Blank result
+303,A,Day,2026-10-01 12:03:41,PASS,Duplicate event
+403,B,Day,2026-10-01 14:03:41,PASS,Duplicate event
+500,C,Day,2026-10-01 16:00:00,,Blank result
+503,C,Day,2026-10-01 16:03:41,PASS,Duplicate event
+601,B,Night,,,Missing event
+603,A,Night,2026-10-01 18:03:41,PASS,Duplicate event
+631,B,Night,,,Missing event
+661,B,Night,,,Missing event
+691,B,Night,,,Missing event
+703,B,Night,2026-10-01 20:03:41,PASS,Duplicate event
+721,B,Night,,,Missing event
+750,A,Night,2026-10-01 21:00:00,,Blank result
+751,B,Night,,,Missing event
+781,B,Night,,,Missing event
+803,C,Night,2026-10-01 22:03:41,PASS,Duplicate event
+811,B,Night,,,Missing event
+841,B,Night,,,Missing event
+871,B,Night,,,Missing event
+901,B,Night,,,Missing event
+903,A,Night,2026-10-02 00:03:41,PASS,Duplicate event
+931,B,Night,,,Missing event
+961,B,Night,,,Missing event
+991,B,Night,,,Missing event
+1000,B,Night,2026-10-02 02:00:00,,Blank result
+1003,B,Night,2026-10-02 02:03:41,FAIL,Duplicate event
+1021,B,Night,,,Missing event
+1051,B,Night,,,Missing event
+1081,B,Night,,,Missing event
+1103,C,Night,2026-10-02 04:03:41,PASS,Duplicate event
+1111,B,Night,,,Missing event
+1141,B,Night,,,Missing event
+1171,B,Night,,,Missing event
+1203,A,Day,2026-10-02 06:03:41,PASS,Duplicate event
+1250,C,Day,2026-10-02 07:00:00,,Blank result
+1303,B,Day,2026-10-02 08:03:41,PASS,Duplicate event
+1403,C,Day,2026-10-02 10:03:41,PASS,Duplicate event
+1500,A,Day,2026-10-02 12:00:00,,Blank result
+1503,A,Day,2026-10-02 12:03:41,PASS,Duplicate event
+1603,B,Day,2026-10-02 14:03:41,PASS,Duplicate event
+1703,C,Day,2026-10-02 16:03:41,PASS,Duplicate event
+1750,B,Day,2026-10-02 17:00:00,,Blank result
+1801,B,Night,,,Missing event
+1803,A,Night,2026-10-02 18:03:41,PASS,Duplicate event
+1831,B,Night,,,Missing event
+1861,B,Night,,,Missing event
+1891,B,Night,,,Missing event
+1903,B,Night,2026-10-02 20:03:41,PASS,Duplicate event
+1921,B,Night,,,Missing event
+1951,B,Night,,,Missing event
+1981,B,Night,,,Missing event
+2000,C,Night,2026-10-02 22:00:00,,Blank result
+2003,C,Night,2026-10-02 22:03:41,PASS,Duplicate event
+2011,B,Night,,,Missing event
+2041,B,Night,,,Missing event
+2071,B,Night,,,Missing event
+2101,B,Night,,,Missing event
+2103,A,Night,2026-10-03 00:03:41,PASS,Duplicate event
+2131,B,Night,,,Missing event
+2161,B,Night,,,Missing event
+2191,B,Night,,,Missing event
+2203,B,Night,2026-10-03 02:03:41,PASS,Duplicate event
+2221,B,Night,,,Missing event
+2250,A,Night,2026-10-03 03:00:00,,Blank result
+2251,B,Night,,,Missing event
+2281,B,Night,,,Missing event
+2303,C,Night,2026-10-03 04:03:41,PASS,Duplicate event
+2311,B,Night,,,Missing event
+2341,B,Night,,,Missing event
+2371,B,Night,,,Missing event
+2403,A,Day,2026-10-03 06:03:41,PASS,Duplicate event
+2500,B,Day,2026-10-03 08:00:00,,Blank result
+2503,B,Day,2026-10-03 08:03:41,PASS,Duplicate event
+2603,C,Day,2026-10-03 10:03:41,PASS,Duplicate event
+2703,A,Day,2026-10-03 12:03:41,FAIL,Duplicate event
+2750,C,Day,2026-10-03 13:00:00,,Blank result
+2803,B,Day,2026-10-03 14:03:41,PASS,Duplicate event
+2903,C,Day,2026-10-03 16:03:41,PASS,Duplicate event
+3000,A,Night,2026-10-03 18:00:00,,Blank result
+3001,B,Night,,,Missing event
+3003,A,Night,2026-10-03 18:03:41,PASS,Duplicate event
+3031,B,Night,,,Missing event
+3061,B,Night,,,Missing event
+3091,B,Night,,,Missing event
+3103,B,Night,2026-10-03 20:03:41,PASS,Duplicate event
+3121,B,Night,,,Missing event
+3151,B,Night,,,Missing event
+3181,B,Night,,,Missing event
+3203,C,Night,2026-10-03 22:03:41,PASS,Duplicate event
+3211,B,Night,,,Missing event
+3241,B,Night,,,Missing event
+3250,B,Night,2026-10-03 23:00:00,,Blank result
+3271,B,Night,,,Missing event
+3301,B,Night,,,Missing event
+3303,A,Night,2026-10-04 00:03:41,PASS,Duplicate event
+3331,B,Night,,,Missing event
+3361,B,Night,,,Missing event
+3391,B,Night,,,Missing event
+3403,B,Night,2026-10-04 02:03:41,PASS,Duplicate event
+3421,B,Night,,,Missing event
+3451,B,Night,,,Missing event
+3481,B,Night,,,Missing event
+3500,C,Night,2026-10-04 04:00:00,,Blank result
+3503,C,Night,2026-10-04 04:03:41,PASS,Duplicate event
+3511,B,Night,,,Missing event
+3541,B,Night,,,Missing event
+3571,B,Night,,,Missing event
+3603,A,Day,2026-10-04 06:03:41,PASS,Duplicate event
+3703,B,Day,2026-10-04 08:03:41,PASS,Duplicate event
+3750,A,Day,2026-10-04 09:00:00,,Blank result
+3803,C,Day,2026-10-04 10:03:41,PASS,Duplicate event
+3903,A,Day,2026-10-04 12:03:41,PASS,Duplicate event
+4000,B,Day,2026-10-04 14:00:00,,Blank result
+4003,B,Day,2026-10-04 14:03:41,PASS,Duplicate event
+4103,C,Day,2026-10-04 16:03:41,PASS,Duplicate event
+4201,B,Night,,,Missing event
+4203,A,Night,2026-10-04 18:03:41,PASS,Duplicate event
+4231,B,Night,,,Missing event
+4250,C,Night,2026-10-04 19:00:00,,Blank result
+4261,B,Night,,,Missing event
+4291,B,Night,,,Missing event
+4303,B,Night,2026-10-04 20:03:41,PASS,Duplicate event
+4321,B,Night,,,Missing event
+4351,B,Night,,,Missing event
+4381,B,Night,,,Missing event
+4403,C,Night,2026-10-04 22:03:41,FAIL,Duplicate event
+4411,B,Night,,,Missing event
+4441,B,Night,,,Missing event
+4471,B,Night,,,Missing event
+4500,A,Night,2026-10-05 00:00:00,,Blank result
+4501,B,Night,,,Missing event
+4503,A,Night,2026-10-05 00:03:41,PASS,Duplicate event
+4531,B,Night,,,Missing event
+4561,B,Night,,,Missing event
+4591,B,Night,,,Missing event
+4603,B,Night,2026-10-05 02:03:41,PASS,Duplicate event
+4621,B,Night,,,Missing event
+4651,B,Night,,,Missing event
+4681,B,Night,,,Missing event
+4703,C,Night,2026-10-05 04:03:41,PASS,Duplicate event
+4711,B,Night,,,Missing event
+4741,B,Night,,,Missing event
+4750,B,Night,2026-10-05 05:00:00,,Blank result
+4771,B,Night,,,Missing event
+4803,A,Day,2026-10-05 06:03:41,PASS,Duplicate event
+4903,B,Day,2026-10-05 08:03:41,PASS,Duplicate event
+5000,C,Day,2026-10-05 10:00:00,,Blank result
+5003,C,Day,2026-10-05 10:03:41,PASS,Duplicate event
+5103,A,Day,2026-10-05 12:03:41,PASS,Duplicate event
+5203,B,Day,2026-10-05 14:03:41,PASS,Duplicate event
+5250,A,Day,2026-10-05 15:00:00,,Blank result
+5303,C,Day,2026-10-05 16:03:41,PASS,Duplicate event
+5401,B,Night,,,Missing event
+5403,A,Night,2026-10-05 18:03:41,PASS,Duplicate event
+5431,B,Night,,,Missing event
+5461,B,Night,,,Missing event
+5491,B,Night,,,Missing event
+5500,B,Night,2026-10-05 20:00:00,,Blank result
+5503,B,Night,2026-10-05 20:03:41,PASS,Duplicate event
+5521,B,Night,,,Missing event
+5551,B,Night,,,Missing event
+5581,B,Night,,,Missing event
+5603,C,Night,2026-10-05 22:03:41,PASS,Duplicate event
+5611,B,Night,,,Missing event
+5641,B,Night,,,Missing event
+5671,B,Night,,,Missing event
+5701,B,Night,,,Missing event
+5703,A,Night,2026-10-06 00:03:41,PASS,Duplicate event
+5731,B,Night,,,Missing event
+5750,C,Night,2026-10-06 01:00:00,,Blank result
+5761,B,Night,,,Missing event
+5791,B,Night,,,Missing event
+5803,B,Night,2026-10-06 02:03:41,PASS,Duplicate event
+5821,B,Night,,,Missing event
+5851,B,Night,,,Missing event
+5881,B,Night,,,Missing event
+5903,C,Night,2026-10-06 04:03:41,PASS,Duplicate event
+5911,B,Night,,,Missing event
+5941,B,Night,,,Missing event
+5971,B,Night,,,Missing event
+6000,A,Day,2026-10-06 06:00:00,,Blank result
+6003,A,Day,2026-10-06 06:03:41,PASS,Duplicate event
+6103,B,Day,2026-10-06 08:03:41,FAIL,Duplicate event
+6203,C,Day,2026-10-06 10:03:41,PASS,Duplicate event
+6250,B,Day,2026-10-06 11:00:00,,Blank result
+6303,A,Day,2026-10-06 12:03:41,PASS,Duplicate event
+6403,B,Day,2026-10-06 14:03:41,PASS,Duplicate event
+6500,C,Day,2026-10-06 16:00:00,,Blank result
+6503,C,Day,2026-10-06 16:03:41,PASS,Duplicate event
+6601,B,Night,,,Missing event
+6603,A,Night,2026-10-06 18:03:41,PASS,Duplicate event
+6631,B,Night,,,Missing event
+6661,B,Night,,,Missing event
+6691,B,Night,,,Missing event
+6703,B,Night,2026-10-06 20:03:41,PASS,Duplicate event
+6721,B,Night,,,Missing event
+6750,A,Night,2026-10-06 21:00:00,,Blank result
+6751,B,Night,,,Missing event
+6781,B,Night,,,Missing event
+6803,C,Night,2026-10-06 22:03:41,PASS,Duplicate event
+6811,B,Night,,,Missing event
+6841,B,Night,,,Missing event
+6871,B,Night,,,Missing event
+6901,B,Night,,,Missing event
+6903,A,Night,2026-10-07 00:03:41,PASS,Duplicate event
+6931,B,Night,,,Missing event
+6961,B,Night,,,Missing event
+6991,B,Night,,,Missing event
+7000,B,Night,2026-10-07 02:00:00,,Blank result
+7003,B,Night,2026-10-07 02:03:41,PASS,Duplicate event
+7021,B,Night,,,Missing event
+7051,B,Night,,,Missing event
+7081,B,Night,,,Missing event
+7103,C,Night,2026-10-07 04:03:41,PASS,Duplicate event
+7111,B,Night,,,Missing event
+7141,B,Night,,,Missing event
+7171,B,Night,,,Missing event
+7203,A,Day,2026-10-07 06:03:41,PASS,Duplicate event
+7250,C,Day,2026-10-07 07:00:00,,Blank result
+7303,B,Day,2026-10-07 08:03:41,PASS,Duplicate event
+7403,C,Day,2026-10-07 10:03:41,PASS,Duplicate event
+7500,A,Day,2026-10-07 12:00:00,,Blank result
+7503,A,Day,2026-10-07 12:03:41,PASS,Duplicate event
+7603,B,Day,2026-10-07 14:03:41,PASS,Duplicate event
+7703,C,Day,2026-10-07 16:03:41,PASS,Duplicate event
+7750,B,Day,2026-10-07 17:00:00,,Blank result
+7801,B,Night,,,Missing event
+7803,A,Night,2026-10-07 18:03:41,FAIL,Duplicate event
+7831,B,Night,,,Missing event
+7861,B,Night,,,Missing event
+7891,B,Night,,,Missing event
+7903,B,Night,2026-10-07 20:03:41,PASS,Duplicate event
+7921,B,Night,,,Missing event
+7951,B,Night,,,Missing event
+7981,B,Night,,,Missing event
+8000,C,Night,2026-10-07 22:00:00,,Blank result
+8003,C,Night,2026-10-07 22:03:41,PASS,Duplicate event
+8011,B,Night,,,Missing event
+8041,B,Night,,,Missing event
+8071,B,Night,,,Missing event
+8101,B,Night,,,Missing event
+8103,A,Night,2026-10-08 00:03:41,PASS,Duplicate event
+8131,B,Night,,,Missing event
+8161,B,Night,,,Missing event
+8191,B,Night,,,Missing event
+8203,B,Night,2026-10-08 02:03:41,PASS,Duplicate event
+8221,B,Night,,,Missing event
+8250,A,Night,2026-10-08 03:00:00,,Blank result
+8251,B,Night,,,Missing event
+8281,B,Night,,,Missing event
+8303,C,Night,2026-10-08 04:03:41,PASS,Duplicate event
+8311,B,Night,,,Missing event
+8341,B,Night,,,Missing event
+8371,B,Night,,,Missing event
+8403,A,Day,2026-10-08 06:03:41,PASS,Duplicate event
+8500,B,Day,2026-10-08 08:00:00,,Blank result
+8503,B,Day,2026-10-08 08:03:41,PASS,Duplicate event
+8603,C,Day,2026-10-08 10:03:41,PASS,Duplicate event
+8703,A,Day,2026-10-08 12:03:41,PASS,Duplicate event
+8750,C,Day,2026-10-08 13:00:00,,Blank result
+8803,B,Day,2026-10-08 14:03:41,PASS,Duplicate event
+8903,C,Day,2026-10-08 16:03:41,PASS,Duplicate event
+9000,A,Night,2026-10-08 18:00:00,,Blank result
+9001,B,Night,,,Missing event
+9003,A,Night,2026-10-08 18:03:41,PASS,Duplicate event
+9031,B,Night,,,Missing event
+9061,B,Night,,,Missing event
+9091,B,Night,,,Missing event
+9103,B,Night,2026-10-08 20:03:41,PASS,Duplicate event
+9121,B,Night,,,Missing event
+9151,B,Night,,,Missing event
+9181,B,Night,,,Missing event
+9203,C,Night,2026-10-08 22:03:41,PASS,Duplicate event
+9211,B,Night,,,Missing event
+9241,B,Night,,,Missing event
+9250,B,Night,2026-10-08 23:00:00,,Blank result
+9271,B,Night,,,Missing event
+9301,B,Night,,,Missing event
+9303,A,Night,2026-10-09 00:03:41,PASS,Duplicate event
+9331,B,Night,,,Missing event
+9361,B,Night,,,Missing event
+9391,B,Night,,,Missing event
+9403,B,Night,2026-10-09 02:03:41,PASS,Duplicate event
+9421,B,Night,,,Missing event
+9451,B,Night,,,Missing event
+9481,B,Night,,,Missing event
+9500,C,Night,2026-10-09 04:00:00,,Blank result
+9503,C,Night,2026-10-09 04:03:41,FAIL,Duplicate event
+9511,B,Night,,,Missing event
+9541,B,Night,,,Missing event
+9571,B,Night,,,Missing event
+9603,A,Day,2026-10-09 06:03:41,PASS,Duplicate event
+9703,B,Day,2026-10-09 08:03:41,PASS,Duplicate event
+9750,A,Day,2026-10-09 09:00:00,,Blank result
+9803,C,Day,2026-10-09 10:03:41,PASS,Duplicate event
+9903,A,Day,2026-10-09 12:03:41,PASS,Duplicate event
+10000,B,Day,2026-10-09 14:00:00,,Blank result
+10003,B,Day,2026-10-09 14:03:41,PASS,Duplicate event
+10103,C,Day,2026-10-09 16:03:41,PASS,Duplicate event
+10201,B,Night,,,Missing event
+10203,A,Night,2026-10-09 18:03:41,PASS,Duplicate event
+10231,B,Night,,,Missing event
+10250,C,Night,2026-10-09 19:00:00,,Blank result
+10261,B,Night,,,Missing event
+10291,B,Night,,,Missing event
+10303,B,Night,2026-10-09 20:03:41,PASS,Duplicate event
+10321,B,Night,,,Missing event
+10351,B,Night,,,Missing event
+10381,B,Night,,,Missing event
+10403,C,Night,2026-10-09 22:03:41,PASS,Duplicate event
+10411,B,Night,,,Missing event
+10441,B,Night,,,Missing event
+10471,B,Night,,,Missing event
+10500,A,Night,2026-10-10 00:00:00,,Blank result
+10501,B,Night,,,Missing event
+10503,A,Night,2026-10-10 00:03:41,PASS,Duplicate event
+10531,B,Night,,,Missing event
+10561,B,Night,,,Missing event
+10591,B,Night,,,Missing event
+10603,B,Night,2026-10-10 02:03:41,PASS,Duplicate event
+10621,B,Night,,,Missing event
+10651,B,Night,,,Missing event
+10681,B,Night,,,Missing event
+10703,C,Night,2026-10-10 04:03:41,PASS,Duplicate event
+10711,B,Night,,,Missing event
+10741,B,Night,,,Missing event
+10750,B,Night,2026-10-10 05:00:00,,Blank result
+10771,B,Night,,,Missing event
+10803,A,Day,2026-10-10 06:03:41,PASS,Duplicate event
+10903,B,Day,2026-10-10 08:03:41,PASS,Duplicate event
+11000,C,Day,2026-10-10 10:00:00,,Blank result
+11003,C,Day,2026-10-10 10:03:41,PASS,Duplicate event
+11103,A,Day,2026-10-10 12:03:41,PASS,Duplicate event
+11203,B,Day,2026-10-10 14:03:41,FAIL,Duplicate event
+11250,A,Day,2026-10-10 15:00:00,,Blank result
+11303,C,Day,2026-10-10 16:03:41,PASS,Duplicate event
+11401,B,Night,,,Missing event
+11403,A,Night,2026-10-10 18:03:41,PASS,Duplicate event
+11431,B,Night,,,Missing event
+11461,B,Night,,,Missing event
+11491,B,Night,,,Missing event
+11500,B,Night,2026-10-10 20:00:00,,Blank result
+11503,B,Night,2026-10-10 20:03:41,PASS,Duplicate event
+11521,B,Night,,,Missing event
+11551,B,Night,,,Missing event
+11581,B,Night,,,Missing event
+11603,C,Night,2026-10-10 22:03:41,PASS,Duplicate event
+11611,B,Night,,,Missing event
+11641,B,Night,,,Missing event
+11671,B,Night,,,Missing event
+11701,B,Night,,,Missing event
+11703,A,Night,2026-10-11 00:03:41,PASS,Duplicate event
+11731,B,Night,,,Missing event
+11750,C,Night,2026-10-11 01:00:00,,Blank result
+11761,B,Night,,,Missing event
+11791,B,Night,,,Missing event
+11803,B,Night,2026-10-11 02:03:41,PASS,Duplicate event
+11821,B,Night,,,Missing event
+11851,B,Night,,,Missing event
+11881,B,Night,,,Missing event
+11903,C,Night,2026-10-11 04:03:41,PASS,Duplicate event
+11911,B,Night,,,Missing event
+11941,B,Night,,,Missing event
+11971,B,Night,,,Missing event

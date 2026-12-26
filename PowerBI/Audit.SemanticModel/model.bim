@@ -1,0 +1,101 @@
+{
+  "name": "Audit",
+  "compatibilityLevel": 1600,
+  "model": {
+    "culture": "en-US",
+    "tables": [
+      {
+        "name": "Operations",
+        "columns": [
+          {
+            "name": "Stage",
+            "sourceColumn": "Stage",
+            "dataType": "string"
+          },
+          {
+            "name": "Line",
+            "sourceColumn": "Line",
+            "dataType": "string"
+          },
+          {
+            "name": "Shift",
+            "sourceColumn": "Shift",
+            "dataType": "string"
+          },
+          {
+            "name": "Expected",
+            "sourceColumn": "Expected",
+            "dataType": "int64"
+          },
+          {
+            "name": "Missing",
+            "sourceColumn": "Missing",
+            "dataType": "int64"
+          },
+          {
+            "name": "Duplicates",
+            "sourceColumn": "Duplicates",
+            "dataType": "int64"
+          },
+          {
+            "name": "Blanks",
+            "sourceColumn": "Blanks",
+            "dataType": "int64"
+          },
+          {
+            "name": "Valid",
+            "sourceColumn": "Valid",
+            "dataType": "int64"
+          },
+          {
+            "name": "Exceptions",
+            "sourceColumn": "Exceptions",
+            "dataType": "int64"
+          },
+          {
+            "name": "Rate",
+            "sourceColumn": "Rate",
+            "dataType": "double"
+          },
+          {
+            "name": "Group",
+            "sourceColumn": "Group",
+            "dataType": "string"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Operations",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": "#table({\"Stage\",\"Line\",\"Shift\",\"Expected\",\"Missing\",\"Duplicates\",\"Blanks\",\"Valid\",\"Exceptions\",\"Rate\",\"Group\"}, {{\"Before\",\"A\",\"Day\",2000,0,20,8,1972,28,0.014,\"A / Day\"},{\"Before\",\"A\",\"Night\",2000,0,20,8,1972,28,0.014,\"A / Night\"},{\"Before\",\"B\",\"Day\",2000,0,20,8,1972,28,0.014,\"B / Day\"},{\"Before\",\"B\",\"Night\",2000,200,20,8,1772,228,0.114,\"B / Night\"},{\"Before\",\"C\",\"Day\",2000,0,20,8,1972,28,0.014,\"C / Day\"},{\"Before\",\"C\",\"Night\",2000,0,20,8,1972,28,0.014,\"C / Night\"},{\"After\",\"A\",\"Day\",2000,0,20,8,1972,28,0.014,\"A / Day\"},{\"After\",\"A\",\"Night\",2000,0,20,8,1972,28,0.014,\"A / Night\"},{\"After\",\"B\",\"Day\",2000,0,20,8,1972,28,0.014,\"B / Day\"},{\"After\",\"B\",\"Night\",2000,0,20,8,1972,28,0.014,\"B / Night\"},{\"After\",\"C\",\"Day\",2000,0,20,8,1972,28,0.014,\"C / Day\"},{\"After\",\"C\",\"Night\",2000,0,20,8,1972,28,0.014,\"C / Night\"}})"
+            }
+          }
+        ],
+        "measures": [
+          {
+            "name": "Affected units",
+            "expression": "SUM(Operations[Exceptions])",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Missing events",
+            "expression": "SUM(Operations[Missing])",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Duplicate IDs",
+            "expression": "SUM(Operations[Duplicates])",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Blank results",
+            "expression": "SUM(Operations[Blanks])",
+            "formatString": "#,0"
+          }
+        ]
+      }
+    ]
+  }
+}
