@@ -4,7 +4,9 @@ import csv
 import sqlite3
 from datetime import datetime, timedelta
 
-root = Path(__file__).resolve().parent
+project = Path(__file__).resolve().parents[1]
+root = project / "data"
+root.mkdir(exist_ok=True)
 db = sqlite3.connect(":memory:")
 db.executescript("""
 CREATE TABLE expected(unit INTEGER PRIMARY KEY, line TEXT, shift TEXT);
@@ -24,7 +26,7 @@ for i in range(12000):
     db.execute("INSERT INTO events VALUES (?,?,?)",(i,str(t),result))
     if i % 100 == 3:
         db.execute("INSERT INTO events VALUES (?,?,?)",(i,str(t+timedelta(seconds=5)),result))
-db.executescript((root/"checks.sql").read_text())
+db.executescript((project / "sql" / "sqlite_audit.sql").read_text())
 def export(name,query):
     cursor = db.execute(query)
     rows = cursor.fetchall()
@@ -33,8 +35,8 @@ def export(name,query):
         w.writerow([col[0] for col in cursor.description])
         w.writerows(rows)
     return rows
-issues = export("exceptions.csv","SELECT * FROM audit WHERE issue <> 'OK' ORDER BY unit")
-summary = export("line_report.csv","SELECT * FROM report ORDER BY line,shift")
+issues = export("unit_exceptions.csv","SELECT * FROM audit WHERE issue <> 'OK' ORDER BY unit")
+summary = export("before_replay.csv","SELECT * FROM report ORDER BY line,shift")
 assert sum(r[2] for r in summary)==12000
 assert len(issues)==368
 assert [(r[0],r[1],r[3]) for r in summary if r[3]]==[("B","Night",200)]
@@ -47,7 +49,7 @@ baseline = list(db.execute("select * from events order by rowid"))
 assert len(baseline) == 11920 and len(summary) == 6
 payload = dict(expected=list(db.execute("select * from expected")), events=baseline, report=summary)
 (root/"fixture.json").write_text(json.dumps(payload))
-with (root/"audit.log").open("w") as log:
+with (root/"exceptions.log").open("w") as log:
     for unit,line,shift,_,_,issue in issues:
         print(unit,line,shift,issue.replace(" ","_"),file=log)
 db.execute("CREATE TABLE station(unit INTEGER PRIMARY KEY, received TEXT, result TEXT)")
@@ -60,20 +62,19 @@ def replay():
 first = replay()
 second = replay()
 assert (first,second)==(200,0)
-after=export("recovery.csv","select * from report order by line,shift")
+after=export("after_replay.csv","select * from report order by line,shift")
 assert all(tuple(r[3:])==(0,20,8,1972,1.4) for r in after)
 assert db.execute("select count(*) from audit where result='FAIL' and issue='OK'").fetchone()[0]>0
-with (root/"operations.csv").open("w",newline="") as f:
+with (root/"shift_comparison.csv").open("w",newline="") as f:
     w=csv.writer(f)
     w.writerow("Stage Line Shift Expected Missing Duplicates Blanks Valid Exceptions Rate".split())
     for stage,rows in [('Before',summary),('After',after)]:
         for line,shift,n,m,d,b,v,pct in rows:
             w.writerow([stage,line,shift,n,m,d,b,v,n-v,(n-v)/n])
-with (root/"incidents.csv").open("w",newline="") as f:
+with (root/"incident_register.csv").open("w",newline="") as f:
     w=csv.writer(f)
     w.writerow(['ID','Issue','Owner','Before','After','State','Next step'])
     for j,(issue,owner,action) in enumerate([('Missing event','Data engineering','Monitor next shift'),('Duplicate event','Integration team','Compare retry keys'),('Blank result','Station team','Verify source readings')]):
         count=sum(r[3+j] for r in after)
         w.writerow([f'INC-{j+1:02}',issue,owner,sum(r[3+j] for r in summary),count,'Open' if count else 'Resolved',action])
 print("Replay inserted",first,"then",second,"rows. Remaining exceptions:",sum(r[2]-r[6] for r in after))
-

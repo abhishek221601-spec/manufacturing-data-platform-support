@@ -8,6 +8,8 @@
   "name": "manufacturing-data-platform-support",
   "private": true,
   "scripts": {
-    "test": "node verify.mjs && node dashboard-test.mjs && node test.mjs"
+    "test": "node tests/postgres.test.mjs && node tests/dashboard.test.mjs && node tests/triage.test.mjs",
+    "triage": "node src/triage/cli.mjs",
+    "test:kafka": "node tests/postgres.test.mjs --kafka"
   }
 }

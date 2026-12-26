@@ -3,7 +3,7 @@ import {PGlite} from '@electric-sql/pglite'
 import {Kafka} from 'kafkajs'
 import assert from 'node:assert/strict'
 import {randomUUID} from 'node:crypto'
-const {expected,events,report}=JSON.parse(read('fixture.json'))
+const {expected,events,report}=JSON.parse(read(new URL('../data/fixture.json', import.meta.url)))
 const packets=events.map(([unit,received,result],id)=>({key:String(unit),value:JSON.stringify({id,unit,received,result})}))
 const records=new Map()
 function ingest(message){
@@ -33,7 +33,7 @@ if(process.argv.includes('--kafka')){
 }else{packets.forEach(ingest);ingest(packets[0])}
 assert.equal(records.size,events.length)
 const db=new PGlite()
-await db.exec(read('postgres.sql','utf8'))
+await db.exec(read(new URL('../sql/postgres_audit.sql', import.meta.url), 'utf8'))
 for(const [target,data,cast] of [['expected(unit,line,shift)',expected,'text'],['events(unit,received,result)',Array.from(records.values()),'timestamp']]){
  await db.query('insert into '+target+' select (v->>0)::int,(v->>1)::'+cast+',v->>2 from jsonb_array_elements($1::jsonb) as t(v)',[JSON.stringify(data)])
 }

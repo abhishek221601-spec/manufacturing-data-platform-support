@@ -2,7 +2,7 @@ import {McpServer} from '@modelcontextprotocol/sdk/server/mcp.js'
 import {StdioServerTransport} from '@modelcontextprotocol/sdk/server/stdio.js'
 import {readFileSync} from 'node:fs'
 import {z} from 'zod'
-const csv=readFileSync(new URL('incidents.csv',import.meta.url),'utf8').trim().split(/\r?\n/).slice(1)
+const csv=readFileSync(new URL('../../data/incident_register.csv',import.meta.url),'utf8').trim().split(/\r?\n/).slice(1)
 const tokens=s=>s.toLowerCase().match(/[a-z]+/g)||[]
 const training=[
  'missing absent dropped gap incomplete lost report absent missing delivery ingestion missing rows short count',
@@ -20,4 +20,3 @@ function classify(text){
 const server=new McpServer({name:'station-triage',version:'1.0.0'})
 server.registerTool('triage',{description:'Classify a simulated manufacturing ticket and retrieve incident evidence. Read only.',inputSchema:{symptom:z.string().min(1).max(500)}},async({symptom})=>({content:[{type:'text',text:classify(symptom)}]}))
 await server.connect(new StdioServerTransport())
-

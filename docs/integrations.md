@@ -1,0 +1,16 @@
+# Data files and optional integrations
+
+Run commands from the project root.
+
+- src/reconcile_events.py generates expected units, station records and the event feed. sql/sqlite_audit.sql classifies each unit. The generated data/fixture.json is the pre-recovery integration input. Run python src/reconcile_events.py before node tests/postgres.test.mjs. data/exceptions.log and data/unit_exceptions.csv contain pre-recovery anomalies.
+- data/before_replay.csv and data/after_replay.csv are snapshots. data/shift_comparison.csv combines both. Compare stages separately to avoid double-counting. Rate is a fraction, exception_pct is in percentage points.
+- data/incident_register.csv groups issues by owner. IDs and owner labels are simulated. Run src/reconcile_events.py before starting the MCP server so it reads the current snapshot.
+- src/triage/server.mjs exposes a read-only triage tool over stdio. src/triage/cli.mjs calls it. A small multinomial Naive Bayes classifier uses hand-written examples, equal priors, add-one smoothing and a log-score margin of 0.4. It returns a suggested owner and next action or asks for review. The four smoke tests do not measure real-world accuracy. The tool cannot modify records. To connect an MCP host, use node as the command with the absolute path to src/triage/server.mjs as the sole argument.
+- Optional Kafka test: on a disposable local broker, set KAFKA_BROKER to its host and port and run node tests/postgres.test.mjs --kafka. It creates a unique single-partition topic, publishes the fixture, consumes it and checks PostgreSQL results. The topic remains for inspection. No live broker was used in the local checks.
+
+## Reporting options
+The offline HTML dashboard is ready to view. The following are source files for separate applications and require host validation.
+
+1. Power BI Desktop with project support. Open reports/powerbi/Audit.pbip and refresh. The embedded Power Query table holds the twelve snapshot rows. Use python src/build_reports.py to rebuild this project after regenerating the CSV. The script replaces the generated files, so save any manual changes separately. Compare affected units, missing events, duplicates and blanks by line and shift. If the project format is incompatible, import data/shift_comparison.csv through reports/excel/import_shifts.pq, create a Line & " / " & Shift group in Power Query, and chart each count by group with Stage as legend.
+2. Excel with Power Query and Office Scripts. In a fresh workbook create a blank query named Operations. Paste reports/excel/import_shifts.pq into Advanced Editor, changing the example path to the extracted data/shift_comparison.csv. Load it as a table named Operations. Paste reports/excel/build_review.ts into Automate > New Script and run once. On Review, change H4 and H5 to select the line and shift. XLOOKUP returns the rates for both stages. Compare the PivotTable columns separately. Refresh the query, then the pivot, after any data changes.
+3. Local checks covered report data, dashboard calculation and filter logic, shell output, PostgreSQL, SQLite, MCP and the TypeScript syntax. No Excel or Power BI desktop rendering, Linux deployment or production acceptance is claimed.

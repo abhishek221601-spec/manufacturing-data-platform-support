@@ -1,10 +1,10 @@
 """Generate a portable Power BI project and a browser view from the same report."""
 import csv,json
 from pathlib import Path
-root=Path(__file__).parent
-rows=list(csv.DictReader((root/'operations.csv').open()))
+root = Path(__file__).resolve().parents[1]
+rows=list(csv.DictReader((root/'data/shift_comparison.csv').open()))
 def save(path,obj):
-    p=root/'PowerBI'/path
+    p=root/'reports/powerbi'/path
     p.parent.mkdir(parents=True,exist_ok=True)
     p.write_text(json.dumps(obj,indent=2))
     assert json.loads(p.read_text())==obj
@@ -66,5 +66,4 @@ function render(){
  el('next').innerHTML='<p>Integration team — check retry keys for '+sum(after,'Duplicates')+' duplicate IDs.</p><p>Station team — verify source readings for '+sum(after,'Blanks')+' blank results.</p>';
 }
 el('line').onchange=el('shift').onchange=render;render()</script></html>"""
-(root/'Dashboard.html').write_text(html,encoding='utf8')
-
+(root/'reports/dashboard.html').write_text(html,encoding='utf8')
